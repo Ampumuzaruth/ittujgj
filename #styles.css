@@ -1,0 +1,32 @@
+h1{
+  color: crimson;
+  font-family: 'Times New Roman', Times, serif;  
+  font-style: italic;
+}
+p{
+    color: brown;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+body{
+    background-color: crimson;
+}
+blockquote{
+    color: chocolate;
+}
+h2{
+    color: coral;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: oblique;
+}
+table{
+    color: bisque;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#hobbies{
+    background-color: beige;
+
+}
+
+
+
